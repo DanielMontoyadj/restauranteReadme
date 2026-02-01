@@ -1,0 +1,10 @@
+[
+  { "nombre": "Pasta", "precio": 120, "categoria": "Comidas" },
+  { "nombre": "Pollo a la plancha", "precio": 150, "categoria": "Comidas" },
+
+  { "nombre": "Coca-Cola", "precio": 35, "categoria": "Bebidas" },
+  { "nombre": "Café", "precio": 40, "categoria": "Bebidas" },
+
+  { "nombre": "Cono", "precio": 60, "categoria": "Postres" },
+  { "nombre": "Pastel", "precio": 50, "categoria": "Postres" }
+]

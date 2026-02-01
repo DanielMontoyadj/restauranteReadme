@@ -1,0 +1,74 @@
+ScreenManager:
+    InicioScreen:
+    CategoriasScreen:
+    ProductosScreen:
+
+<InicioScreen>:
+    BoxLayout:
+        orientation: "vertical"
+        padding: 40
+        spacing: 20
+
+        Label:
+            text: "Restaurante El sazón"
+            font_size: "32sp"
+
+        Button:
+            text: "Ver menú"
+            size_hint_y: None
+            height: 50
+            on_press:
+                app.root.current = "categorias"
+
+<CategoriasScreen>:
+    BoxLayout:
+        orientation: "vertical"
+        padding: 20
+        spacing: 10
+
+        Label:
+            text: "Categorías"
+            font_size: "28sp"
+
+        ScrollView:
+            GridLayout:
+                id: categorias_box
+                cols: 1
+                spacing: 10
+                size_hint_y: None
+                height: self.minimum_height
+
+<ProductosScreen>:
+    BoxLayout:
+        orientation: "vertical"
+        padding: 20
+        spacing: 10
+
+        Label:
+            canvas.before:
+                Color:
+                    rgba: 1, 1, 1, 1
+            background_color: 1, 1, 1, 1
+            id: titulo
+            text: ""
+            font_size: "28sp"
+
+
+        ScrollView:
+            GridLayout:
+                id: productos_box
+                cols: 1
+                spacing: 10
+                size_hint_y: None
+                height: self.minimum_height
+
+        Button:
+            text: "Volver"
+            size_hint_y: None
+            height: 50
+            background_normal: ""
+            background_color: 0.3, 0.7, 0.4, 1
+            color: 1, 1, 1, 1
+            on_press:
+                app.root.current = "categorias"
+
